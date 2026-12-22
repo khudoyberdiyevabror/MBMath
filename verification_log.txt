@@ -1,0 +1,70 @@
+CONDITIONAL   Theorem A
+              proved only under cited results that Lean has not proved
+PROVED        Theorem B (A)
+PROVED        Theorem B (B)
+PROVED        Text after Theorem A
+PROVED        Theorem 2
+PROVED        Remark 3
+PROVED        Text before Remark 3
+PROVED        Theorem 4
+PROVED        Corollary 5
+PROVED        Corollary 5 (a)
+PROVED        Corollary 5 (b)
+PROVED        Proposition 6
+PROVED        Remark 7 (associative rows)
+PROVED        Remark 7 (associative classes)
+PROVED        Remark 7 (commutative rows)
+PROVED        Remark 7 (anticommutative rows)
+PROVED        Proposition 8
+PROVED        Proposition 8 (bases, $N=4,3$)
+PROVED        Proposition 8 (bases, $N=2$)
+PROVED        Theorem 9
+PROVED        Proposition 10
+PROVED        Example 11
+PROVED        Remark 12
+PROVED        Example 13
+CONDITIONAL   Theorem 14
+              proved only under cited results that Lean has not proved
+CONDITIONAL   Corollary 15
+              proved only under cited results that Lean has not proved
+PROVED        Proposition 16
+PROVED        Theorem 17
+PROVED        Remark 18
+PROVED        Remark 19
+PROVED        Lemma 20
+PROVED        Lemma 21
+PROVED        Lemma 22
+PROVED        Proposition 23
+PROVED        Lemma 24
+PROVED        Lemma 25
+PROVED        Corollary 26
+PROVED        Theorem 27
+PROVED        Lemma 28
+PROVED        Theorem 29
+PROVED        Proposition 33
+PROVED        Proposition 34
+PROVED        Corollary 35
+PROVED        Corollary 36
+PROVED        Proposition 37
+PROVED        Proposition 38
+PROVED        Remark 39
+PROVED        Proposition 40 (A)
+PROVED        Proposition 40 (B)
+PROVED        Proposition 41 (structure)
+PROVED        Proposition 41 (converse)
+PROVED        Proposition 41 (orbit formula)
+PROVED        Proposition 41 (values)
+PROVED        Proposition 41 (value for $n=4$)
+PROVED        Proposition 43 (A)
+PROVED        Proposition 43 (B)
+PROVED        Corollary 44
+PROVED        Example 46
+PROVED        Example 47
+PROVED        Text after Example 47
+PROVED        Proposition 48
+
+check: lake build with Lean 4.37.0: passed
+check: leanchecker, kernel replay of the compiled files: passed
+check: con-leche, an independent kernel, on every theorem used as evidence: passed
+
+58 of 61 results proved, 0 disproved, 3 conditional, 0 not verified.

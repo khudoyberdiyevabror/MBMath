@@ -1,0 +1,70 @@
+project: MBLean
+paper: Algebras with a multiplicative basis: 2-dimensional algebras, embeddings, and open questions
+authors: I. Kaygorodov, A. Khudoyberdiyev, R. Yusupov
+role: author
+file: MB_2dim,quest_for-arxiv_draft_main_corrected.tex
+short: Algebras with a multiplicative basis
+repo: khudoyberdiyevabror/MBMath
+published: 
+# id | label | section | one-line summary
+thmA | Theorem A | Introduction | Classification and count of the two-dimensional algebras with a multiplicative basis, and comparison with the Kaygorodov–Volkov list.
+thmB_a | Theorem B (A) | Introduction | Every $n$-dimensional algebra of type $(m_1,\dots,m_k)$, $m_s\ge2$, is a subalgebra of an $n^2$-dimensional one with a multiplicative basis.
+thmB_b | Theorem B (B) | Introduction | $N_\tau(2)=3$ if at most one $m_s$ equals $2$, and $N_\tau(2)=4$ otherwise.
+txt_44 | Text after Theorem A | Introduction | Up to interchanging the two basis vectors there are $44$ non-zero types.
+thm_2 | Theorem 2 | 1. Two-dimensional algebras | Every multiplicative basis of an $n$-ary algebra, $n\ge2$, can be rescaled to a canonical one.
+rem_3 | Remark 3 | 1. Two-dimensional algebras | If $A^2=0$ every basis is multiplicative, and such an algebra is unique up to isomorphism.
+txt_types | Text before Remark 3 | 1. Two-dimensional algebras | Of the $81$ maps $\tau$, $50$ take both values, $8$ of these are symmetric, giving $29$ types with $A^2=A$.
+thm_4 | Theorem 4 | 1. Two-dimensional algebras | The pairs (algebra, multiplicative basis) with $A^2\ne0$ are classified by the rows of Table 1.
+cor_5 | Corollary 5 | 1. Two-dimensional algebras | The list $\mathcal B$ ($3$ algebras, $6$ one- and $10$ two-parameter families) is complete and no row can be omitted.
+cor_5a | Corollary 5 (a) | 1. Two-dimensional algebras | The coincidences of rows of Table 1 at zero values of the parameters.
+cor_5b | Corollary 5 (b) | 1. Two-dimensional algebras | The isomorphisms between rows of Table 1, e.g. $A_{03}\cong A_{19}^{-1,1}$, $A_{16}^{\alpha,\beta}\cong A_{17}^{p,0}$.
+prop_6 | Proposition 6 | 1. Two-dimensional algebras | Algebras with a multiplicative basis form a subset of dimension $6$ of $\mathbb C^8$ (commutative ones: $5$ of $6$).
+rem_7a | Remark 7 (associative rows) | 1. Two-dimensional algebras | Exactly which rows of Table 1 are associative.
+rem_7d | Remark 7 (associative classes) | 1. Two-dimensional algebras | These form six isomorphism classes, which with the zero algebra are all two-dimensional associative algebras.
+rem_7b | Remark 7 (commutative rows) | 1. Two-dimensional algebras | Exactly which rows of Table 1 are commutative.
+rem_7c | Remark 7 (anticommutative rows) | 1. Two-dimensional algebras | Among the rows of Table 1 only $A_{02}^{-1}$ is anticommutative.
+prop_8 | Proposition 8 | 1. Two-dimensional algebras | $N(A)\in\{0,1,2,3,4,\infty\}$, all values occur, and $N(A)$ for every row of Table 1.
+prop_8a | Proposition 8 (bases, $N=4,3$) | 1. Two-dimensional algebras | The bases listed for $N(A)=4$ and $N(A)=3$ are multiplicative.
+prop_8b | Proposition 8 (bases, $N=2$) | 1. Two-dimensional algebras | The second bases listed for $N(A)=2$ are multiplicative.
+thm_9 | Theorem 9 | 1. Two-dimensional algebras | The algebras with a strictly ($9$) and an almost strictly ($22$) multiplicative basis.
+prop_10 | Proposition 10 | 1. Two-dimensional algebras | In dimension two a quasi-multiplicative basis exists if and only if a multiplicative one does.
+ex_11 | Example 11 | 1. Two-dimensional algebras | A three-dimensional algebra with a quasi-multiplicative but no multiplicative basis.
+rem_12 | Remark 12 | 1. Two-dimensional algebras | For every $n\ge3$ an $n$-dimensional algebra with a quasi-multiplicative but no multiplicative basis.
+ex_13 | Example 13 | 1. Two-dimensional algebras | A three-dimensional Lie algebra without a quasi-multiplicative basis.
+thm_14 | Theorem 14 | 1. Two-dimensional algebras | Each row of Table 1 is isomorphic to exactly one algebra of the Kaygorodov–Volkov list.
+cor_15 | Corollary 15 | 1. Two-dimensional algebras | The algebras of the Kaygorodov–Volkov list without a multiplicative basis, class by class.
+prop_16 | Proposition 16 | 1. Two-dimensional algebras | Degenerations do not preserve the existence of a multiplicative basis, in either direction.
+thm_17 | Theorem 17 | 2. Embeddings | Every $n$-dimensional algebra of type $(m_1,\dots,m_k)$, $m_s\ge2$, embeds in an $n^2$-dimensional one with a multiplicative basis.
+rem_18 | Remark 18 | 2. Embeddings | The magma structure of the basis in Theorem 17; $n^2$ cannot be replaced by $n$.
+rem_19 | Remark 19 | 2. Embeddings | The hypothesis $m_s\ge2$ cannot be dropped: a unary Jordan block embeds in no algebra with a multiplicative basis.
+lem_20 | Lemma 20 | 2. Embeddings | Criterion for embedding in terms of linear forms $\varphi_l$ and labellings $\kappa_s$.
+lem_21 | Lemma 21 | 2. Embeddings | Some two-dimensional algebra of type $\tau$ has no multiplicative basis, so $N_\tau(2)\ge3$.
+lem_22 | Lemma 22 | 2. Embeddings | For $m\ge3$ there are disjoint $G_1,G_2,G_3\subseteq\{1,2,3\}^m$ each giving a spanning set of $(A^*)^{\otimes m}$.
+prop_23 | Proposition 23 | 2. Embeddings | $N_\tau(2)=3$ if all $m_s\ge3$.
+lem_24 | Lemma 24 | 2. Embeddings | In cases (A)–(E) explicit embeddings into three-dimensional algebras with a multiplicative basis.
+lem_25 | Lemma 25 | 2. Embeddings | Every two-dimensional algebra has a multiplicative basis or satisfies one of (A)–(E), or its opposite does.
+cor_26 | Corollary 26 | 2. Embeddings | Every two-dimensional algebra has a frame of type (I).
+thm_27 | Theorem 27 | 2. Embeddings | If at most one $m_s=2$, then $N_\tau(2)=3$; in particular $N(2)=3$.
+lem_28 | Lemma 28 | 2. Embeddings | $\dim L(\Phi,\kappa)\le5$ for frames of types (I), (II) and $\le4$ for type (III).
+thm_29 | Theorem 29 | 2. Embeddings | If $b\ge2$ the embeddable algebras form a subset of dimension $\le D-3b+3$, and $N_\tau(2)=4$.
+prop_33 | Proposition 33 | Open questions | $N(n)^2+(n-1)N(n)\ge n^3$.
+prop_34 | Proposition 34 | Open questions | $A\oplus D$ has a quasi-multiplicative basis; $N(n-1)\le N_{\rm qm}(n)\le N(n)$; small values of $N_q$, $N_{\rm qm}$.
+cor_35 | Corollary 35 | Open questions | $N_{\rm qm}(3)\ge4$, via an explicit four-dimensional algebra with a multiplicative basis.
+cor_36 | Corollary 36 | Open questions | $N_{\rm qm}(n)\ge(n-1)^{3/2}-\frac{n-2}{2}$ for $n\ge3$.
+prop_37 | Proposition 37 | Open questions | Dimension bounds $2n^2-n$, $\frac{3n^2-n}{2}$, $\frac{3n(n-1)}{2}$ for algebras with a multiplicative basis.
+prop_38 | Proposition 38 | Open questions | $M(n)<\infty$ and $M(n)\ge N(\mathbb C^n)$.
+rem_39 | Remark 39 | Open questions | $\mathbb C\oplus D\cong A_{12}^{0,0}$ has infinitely many multiplicative bases although $N(\mathbb C)=1$.
+prop_40a | Proposition 40 (A) | Open questions | $N(\mathbb C^n)\ge n!$.
+prop_40b | Proposition 40 (B) | Open questions | $N(\mathbb C^3)=32$.
+prop_41a | Proposition 41 (structure) | Open questions | The lines of a multiplicative basis of $\mathbb C^n$ with $0$ form a semilattice of abelian groups.
+prop_41b | Proposition 41 (converse) | Open questions | An isomorphism of a twisted contracted semigroup algebra onto $\mathbb C^n$ gives a multiplicative basis.
+prop_41c | Proposition 41 (orbit formula) | Open questions | The bases obtained from a fixed basis by permuting coordinates have its type and form $n!/|\mathrm{Aut}_\ell|$ classes.
+prop_41d | Proposition 41 (values) | Open questions | $N(\mathbb C)=1$, $N(\mathbb C^2)=4$, $N(\mathbb C^3)=32$.
+prop_41e | Proposition 41 (value for $n=4$) | Open questions | $N(\mathbb C^4)=444$.
+prop_43a | Proposition 43 (A) | Open questions | The characteristic polynomial of $T^{s,r}_{e_i}$ is $x^m\prod_c(x^{k_c}-\mu_c)$.
+prop_43b | Proposition 43 (B) | Open questions | $T^{s,r}_{e_i}$ has no Jordan block of size $\ge2$ with a non-zero eigenvalue.
+cor_44 | Corollary 44 | Open questions | If $S(A)$ lies in a proper subspace, then $A$ has no multiplicative basis.
+ex_46 | Example 46 | Open questions | In $A_1(1)$ the set $S(A)$ is the line $\langle e_2\rangle$, so there is no multiplicative basis.
+ex_47 | Example 47 | Open questions | The ternary operation $(xy)z$ on $A_1(1)$ has $S(A)=\langle e_2\rangle$ and no multiplicative basis.
+txt_E4 | Text after Example 47 | Open questions | For $E_4$, $L_x$ and $R_x$ are diagonalizable at $x=e_1+e_2$, $e_1+2e_2$, yet $E_4$ has no multiplicative basis.
+prop_48 | Proposition 48 | Open questions | If $A^2=A$ or $\dim A\le2$, and $A\oplus D$ has a multiplicative basis, then so has $A$.

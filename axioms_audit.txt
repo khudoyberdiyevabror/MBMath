@@ -1,0 +1,122 @@
+MBLean.thmA.conditional : MBLean.thmA.Cited → MBLean.thmA.Claim
+'MBLean.thmA.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.thmB_a.proved : MBLean.thmB_a.Claim
+'MBLean.thmB_a.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.thmB_b.proved : MBLean.thmB_b.Claim
+'MBLean.thmB_b.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.txt_44.proved : MBLean.txt_44.Claim
+'MBLean.txt_44.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.thm_2.proved : MBLean.thm_2.Claim
+'MBLean.thm_2.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.rem_3.proved : MBLean.rem_3.Claim
+'MBLean.rem_3.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.txt_types.proved : MBLean.txt_types.Claim
+'MBLean.txt_types.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.thm_4.proved : MBLean.thm_4.Claim
+'MBLean.thm_4.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.cor_5.proved : MBLean.cor_5.Claim
+'MBLean.cor_5.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.cor_5a.proved : MBLean.cor_5a.Claim
+'MBLean.cor_5a.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.cor_5b.proved : MBLean.cor_5b.Claim
+'MBLean.cor_5b.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_6.proved : MBLean.prop_6.Claim
+'MBLean.prop_6.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.rem_7a.proved : MBLean.rem_7a.Claim
+'MBLean.rem_7a.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.rem_7d.proved : MBLean.rem_7d.Claim
+'MBLean.rem_7d.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.rem_7b.proved : MBLean.rem_7b.Claim
+'MBLean.rem_7b.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.rem_7c.proved : MBLean.rem_7c.Claim
+'MBLean.rem_7c.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_8.proved : MBLean.prop_8.Claim
+'MBLean.prop_8.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_8a.proved : MBLean.prop_8a.Claim
+'MBLean.prop_8a.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_8b.proved : MBLean.prop_8b.Claim
+'MBLean.prop_8b.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.thm_9.proved : MBLean.thm_9.Claim
+'MBLean.thm_9.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_10.proved : MBLean.prop_10.Claim
+'MBLean.prop_10.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.ex_11.proved : MBLean.ex_11.Claim
+'MBLean.ex_11.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.rem_12.proved : MBLean.rem_12.Claim
+'MBLean.rem_12.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.ex_13.proved : MBLean.ex_13.Claim
+'MBLean.ex_13.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.thm_14.conditional : MBLean.thm_14.Cited → MBLean.thm_14.Claim
+'MBLean.thm_14.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.cor_15.conditional : MBLean.cor_15.Cited → MBLean.cor_15.Claim
+'MBLean.cor_15.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_16.proved : MBLean.prop_16.Claim
+'MBLean.prop_16.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.thm_17.proved : MBLean.thm_17.Claim
+'MBLean.thm_17.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.rem_18.proved : MBLean.rem_18.Claim
+'MBLean.rem_18.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.rem_19.proved : MBLean.rem_19.Claim
+'MBLean.rem_19.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.lem_20.proved : MBLean.lem_20.Claim
+'MBLean.lem_20.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.lem_21.proved : MBLean.lem_21.Claim
+'MBLean.lem_21.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.lem_22.proved : MBLean.lem_22.Claim
+'MBLean.lem_22.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_23.proved : MBLean.prop_23.Claim
+'MBLean.prop_23.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.lem_24.proved : MBLean.lem_24.Claim
+'MBLean.lem_24.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.lem_25.proved : MBLean.lem_25.Claim
+'MBLean.lem_25.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.cor_26.proved : MBLean.cor_26.Claim
+'MBLean.cor_26.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.thm_27.proved : MBLean.thm_27.Claim
+'MBLean.thm_27.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.lem_28.proved : MBLean.lem_28.Claim
+'MBLean.lem_28.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.thm_29.proved : MBLean.thm_29.Claim
+'MBLean.thm_29.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_33.proved : MBLean.prop_33.Claim
+'MBLean.prop_33.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_34.proved : MBLean.prop_34.Claim
+'MBLean.prop_34.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.cor_35.proved : MBLean.cor_35.Claim
+'MBLean.cor_35.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.cor_36.proved : MBLean.cor_36.Claim
+'MBLean.cor_36.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_37.proved : MBLean.prop_37.Claim
+'MBLean.prop_37.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_38.proved : MBLean.prop_38.Claim
+'MBLean.prop_38.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.rem_39.proved : MBLean.rem_39.Claim
+'MBLean.rem_39.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_40a.proved : MBLean.prop_40a.Claim
+'MBLean.prop_40a.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_40b.proved : MBLean.prop_40b.Claim
+'MBLean.prop_40b.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_41a.proved : MBLean.prop_41a.Claim
+'MBLean.prop_41a.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_41b.proved : MBLean.prop_41b.Claim
+'MBLean.prop_41b.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_41c.proved : MBLean.prop_41c.Claim
+'MBLean.prop_41c.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_41d.proved : MBLean.prop_41d.Claim
+'MBLean.prop_41d.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_41e.proved : MBLean.prop_41e.Claim
+'MBLean.prop_41e.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_43a.proved : MBLean.prop_43a.Claim
+'MBLean.prop_43a.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_43b.proved : MBLean.prop_43b.Claim
+'MBLean.prop_43b.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.cor_44.proved : MBLean.cor_44.Claim
+'MBLean.cor_44.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.ex_46.proved : MBLean.ex_46.Claim
+'MBLean.ex_46.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.ex_47.proved : MBLean.ex_47.Claim
+'MBLean.ex_47.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.txt_E4.proved : MBLean.txt_E4.Claim
+'MBLean.txt_E4.proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+MBLean.prop_48.proved : MBLean.prop_48.Claim
+'MBLean.prop_48.proved' depends on axioms: [propext, Classical.choice, Quot.sound]

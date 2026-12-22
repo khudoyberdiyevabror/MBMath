@@ -1,0 +1,13 @@
+name: Lean verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+      - name: Check every result with Lean
+        run: lean --run leanonly.lean verify --allow-conditional
